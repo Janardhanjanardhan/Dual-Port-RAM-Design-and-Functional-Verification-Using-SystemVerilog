@@ -1,0 +1,2 @@
+Implemented functional coverage by extending the transaction class and defining coverpoints and coverage bins.
+Executed multiple regression runs, progressively improving functional coverage from 86.66% to 93% and finally achieving 100% functional coverage.
