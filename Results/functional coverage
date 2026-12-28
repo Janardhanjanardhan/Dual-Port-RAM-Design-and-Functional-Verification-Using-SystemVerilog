@@ -1,2 +1,4 @@
-Implemented functional coverage by extending the transaction class and defining coverpoints and coverage bins.
-Executed multiple regression runs, progressively improving functional coverage from 86.66% to 93% and finally achieving 100% functional coverage.
+Implemented functional coverage by extending the transaction class and defining coverpoints and coverage bins to verify different RAM operations and corner cases.
+Performed multiple regression runs using different random seeds for TEST1 and TEST2 to explore various input combinations and improve coverage.
+Analyzed coverage reports after each regression run and refined the random stimulus to improve coverage from 86.66% to 93%, 
+finally achieving 100% functional coverage.
