@@ -23,5 +23,8 @@ Designed and verified a Dual-Port RAM using Verilog/SystemVerilog in the VC SpyG
 
 ## Functional Coverage
 
-![TEST1](Results/Screenshot (338).png))
+![Regression - TEST1](https://github.com/Janardhanjanardhan/Dual-Port-RAM-Design-and-Functional-Verification-Using-SystemVerilog/blob/2cb92d7e0bb9b570a85218253bf7c1289b4e08ca/Results/Screenshot%20(338).png?raw=true)
 
+![Regression - TEST2](https://github.com/Janardhanjanardhan/Dual-Port-RAM-Design-and-Functional-Verification-Using-SystemVerilog/blob/2cb92d7e0bb9b570a85218253bf7c1289b4e08ca/Results/Screenshot%20(339).png?raw=true)
+
+![Regression - TEST3](https://github.com/Janardhanjanardhan/Dual-Port-RAM-Design-and-Functional-Verification-Using-SystemVerilog/blob/2cb92d7e0bb9b570a85218253bf7c1289b4e08ca/Results/Screenshot%20(331).png?raw=true)
