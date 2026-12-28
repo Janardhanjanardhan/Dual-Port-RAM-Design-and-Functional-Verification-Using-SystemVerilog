@@ -23,7 +23,5 @@ Designed and verified a Dual-Port RAM using Verilog/SystemVerilog in the VC SpyG
 
 ## Functional Coverage
 
-![Dual Port RAM Architecture](## Architecture Diagram
-
-![Dual Port RAM Architecture](PASTE_COPIED_PATH_HERE))
+![TEST1](Results/Screenshot (338).png))
 
